@@ -7,6 +7,14 @@
 Plataforma web que conecta colectivos con personas que colaboran de forma voluntaria en sus proyectos:
 front en React y API REST en Node.js y Express sobre MongoDB.
 
+## Mi parte (Santino Lázzari)
+
+- Registro e inicio de sesión con JWT y bcrypt.
+- Búsqueda de proyectos compatibles con las habilidades de cada persona: coincidencia total o parcial, habilidades faltantes y cupos.
+- Contacto interno a varias personas, con réplica por medios externos.
+- En el front (React y Tailwind CSS): explorador de proyectos con filtros, buscador de personas voluntarias con contacto directo y bandeja de mensajes.
+- Documentación de la API en Swagger, con tests que comparan las rutas reales con las documentadas.
+
 ---
 
 Este repositorio es la base para el Trabajo Práctico de la materia **Desarrollo de Software (DDS)** de la carrera **Ingeniería en Sistemas de Información** de la **UTN FRBA**. Se trata de un **monorepo** que integra una aplicación frontend con Create React App y un backend con Express, facilitando el desarrollo y la gestión de ambos proyectos en un único entorno.
